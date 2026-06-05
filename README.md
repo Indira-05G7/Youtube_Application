@@ -4,6 +4,14 @@ A responsive YouTube homepage clone built using **HTML5** and **CSS3**. This pro
 
 ---
 
+## 🚀 Live Demo
+
+👉 [View Live Website](https://indira-05g7.github.io/Youtube_Application/youtube.html)
+
+## 📂 Repository
+
+👉 [View Source Code](https://github.com/Indira-05G7/Youtube_Application)
+
 ## 🚀 Features
 
 - Responsive YouTube-inspired homepage
